@@ -72,6 +72,7 @@ while True:
 ## OUTPUT
 <img width="1843" height="831" alt="image" src="https://github.com/user-attachments/assets/18b2ed49-bdd2-4a54-a171-67febcb9f40c" />
 <img width="1787" height="127" alt="image" src="https://github.com/user-attachments/assets/3b8a9023-525a-42da-9acc-f35fee690fc8" />
+<img width="1797" height="173" alt="image" src="https://github.com/user-attachments/assets/18f7cb40-8fe3-4342-88bf-0f5ce333e1e9" />
 
 
 ## Result

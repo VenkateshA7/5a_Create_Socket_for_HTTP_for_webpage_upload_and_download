@@ -38,31 +38,41 @@ s.close()
 ## server 
 ```
 import socket
+
 s = socket.socket()
-s.bind(("localhost",8081))
+s.bind(("localhost", 8081))
 s.listen(1)
+
 print("Server running...")
+
 while True:
-    c,addr = s.accept()
+    c, addr = s.accept()
     request = c.recv(1024).decode()
     print("Request received")
+
     if "GET" in request:
-        f = open("index.html","r")
+        f = open("C:\\Users\\acer\\OneDrive\\Pictures\\Documents\\computer network\\index.html", "r")
         data = f.read()
         f.close()
+
         response = "HTTP/1.1 200 OK\n\n" + data
         c.send(response.encode())
+
     elif "POST" in request:
         data = request.split("\n\n")[1]
-        f = open("upload.txt","w")
+
+        f = open("upload.txt", "w")
         f.write(data)
         f.close()
+
         c.send("HTTP/1.1 200 OK\n\nFile Uploaded".encode())
+
     c.close()
 ```
 ## OUTPUT
-<img width="1528" height="210" alt="image" src="https://github.com/user-attachments/assets/4660a14e-a7f6-4f0d-a060-d546cba838a2" />
-<img width="1436" height="258" alt="image" src="https://github.com/user-attachments/assets/b071d801-3c84-405a-8089-435de5bf51b6" />
+<img width="1843" height="831" alt="image" src="https://github.com/user-attachments/assets/18b2ed49-bdd2-4a54-a171-67febcb9f40c" />
+<img width="1787" height="127" alt="image" src="https://github.com/user-attachments/assets/3b8a9023-525a-42da-9acc-f35fee690fc8" />
+
 
 ## Result
 Thus the socket for HTTP for web page upload and download created and Executed
